@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ảnh Panda</title>
+</head>
+<body style="text-align:center; background:#f4f4f4;">
+    <h1>Ảnh Panda của tôi</h1>
+    <img src="panda.jpg" alt="Panda" width="300">
+</body>
+</html>
